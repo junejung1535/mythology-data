@@ -247,7 +247,8 @@
       "창조",
       "금성",
       "케찰코아틀"
-    ]
+    ],
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Quetzalc%C3%B3atl_como_la_serpiente_emplumada_y_el_dios_del_viento_Eh%C3%A9catl%2C_en_el_folio_19.jpg"
   },
   {
     "name": "아난시",
@@ -271,7 +272,8 @@
       "지혜",
       "재치",
       "아난시"
-    ]
+    ],
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Anansi-34.png"
   },
   {
     "name": "에를릭 칸",
@@ -295,7 +297,8 @@
       "울겐",
       "에를릭 칸",
       "에를릭 한"
-    ]
+    ],
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Court_of_Erlik_Khan.jpg"
   },
   {
     "name": "펜리르",
@@ -325,6 +328,7 @@
       "라그나로크",
       "북유럽",
       "펜리르"
-    ]
+    ],
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fenrir_%28Manual_of_Mythology%29.jpg"
   }
 ]
