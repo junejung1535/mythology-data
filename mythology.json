@@ -516,5 +516,33 @@
     "imageUrls": [
       "https://commons.wikimedia.org/wiki/Special:FilePath/Naqsh_i_Rustam._Investiture_d%27Ardashir_1.jpg"
     ]
+  },
+  {
+    "name": "바바 야가",
+    "culture": "동슬라브",
+    "type": "마녀",
+    "summary": "숲속의 오두막에 살며 이야기 속에서 도움을 주기도 하고 위협이 되기도 하는 슬라브 민속의 마녀",
+    "description": "바바 야가는 러시아·우크라이나·벨라루스 등 동슬라브 지역의 민담에 등장하는 초자연적 존재이다. 흔히 숲속 깊은 곳에 있는 닭 다리 달린 오두막에 살며, 이야기마다 주인공을 시험하거나 돕고 때로는 위협하는 등 상반된 역할을 맡는다.",
+    "appearance": "대개 나이가 많고 마른 여성으로, 길고 뾰족한 코와 뼈처럼 앙상한 다리 등을 지닌 모습으로 묘사된다. 외모는 전승과 삽화에 따라 다양하다.",
+    "abilities": "마법을 사용하고 신비한 숲속 오두막을 다스리는 존재로 그려진다. 일부 이야기에서는 절구통을 타고 이동하며 공이와 빗자루를 함께 사용한다.",
+    "symbols": "닭 다리 달린 오두막, 숲, 절구통, 공이, 빗자루",
+    "story": "민담에서 바바 야가는 숲속 오두막에 찾아온 주인공에게 어려운 시험을 내거나 위험을 주기도 하지만, 조건을 충족한 주인공에게 조언이나 마법의 물건을 건네기도 한다. 오두막은 닭 다리 위에 서 있으며, 방문자가 말을 걸면 숲을 등지고 방문자 쪽을 향하도록 돌아선다고 전해진다. 세부 모습과 역할은 이야기마다 다르다.",
+    "relatedNames": [],
+    "keywords": [
+      "슬라브 민담",
+      "동슬라브",
+      "마녀",
+      "숲",
+      "닭 다리 오두막",
+      "절구통",
+      "공이",
+      "빗자루",
+      "바바 야가"
+    ],
+    "imageUrl": "https://www.artmajeur.com/medias/standard/i/r/irene-vlassova/artwork/8169082_babajaga-min.jpg",
+    "imageUrls": [
+      "https://www.artmajeur.com/medias/standard/i/r/irene-vlassova/artwork/8169082_babajaga-min.jpg",
+      "https://pavelgvozdev.ru/ogs_tournament/babayaga/Hut.jpg"
+    ]
   }
 ]
